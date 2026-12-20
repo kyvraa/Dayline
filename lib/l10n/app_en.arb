@@ -1367,7 +1367,7 @@
   "taskDuplicated": "Task duplicated",
   "taskHandoverOptional": "Task handover (optional)",
   "taskKeepsItsOriginalDeadlineThis": "The task keeps its original deadline. This reminder is only for follow-up.",
-  "taskManagement": "Task Management",
+  "taskManagement": "Dayline",
   "taskMayHaveBeenMovedOr": "The task may have been moved or is no longer available.",
   "taskMovedToTrash": "Task moved to Trash",
   "taskNotFound": "Task not found",

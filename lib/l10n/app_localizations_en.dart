@@ -2441,7 +2441,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'The task keeps its original deadline. This reminder is only for follow-up.';
 
   @override
-  String get taskManagement => 'Task Management';
+  String get taskManagement => 'Dayline';
 
   @override
   String get taskMayHaveBeenMovedOr =>
