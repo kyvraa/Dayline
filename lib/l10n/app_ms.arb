@@ -1367,7 +1367,7 @@
   "taskDuplicated": "Tugas diduplikat",
   "taskHandoverOptional": "Serah tugas (pilihan)",
   "taskKeepsItsOriginalDeadlineThis": "Tugas tetap mempunyai tarikh akhir asalnya. Peringatan ini khusus untuk susulan.",
-  "taskManagement": "Pengurusan Tugas",
+  "taskManagement": "Dayline",
   "taskMayHaveBeenMovedOr": "Tugas mungkin telah dipindahkan atau tidak lagi tersedia.",
   "taskMovedToTrash": "Tugas dipindahkan ke Tong Sampah",
   "taskNotFound": "Tugas tidak ditemui",

@@ -9,8 +9,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.19.6'
+          flutter-version: '3.50.3'
           channel: stable
+      - name: Install SQLite dev library for guest store tests
+        run: sudo apt-get update && sudo apt-get install -y libsqlite3-dev
       - run: flutter pub get
       - name: Supply analysis import without Firebase configuration
         run: |

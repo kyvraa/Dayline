@@ -2450,7 +2450,7 @@ class AppLocalizationsMs extends AppLocalizations {
       'Tugas tetap mempunyai tarikh akhir asalnya. Peringatan ini khusus untuk susulan.';
 
   @override
-  String get taskManagement => 'Pengurusan Tugas';
+  String get taskManagement => 'Dayline';
 
   @override
   String get taskMayHaveBeenMovedOr =>

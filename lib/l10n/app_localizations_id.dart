@@ -2443,7 +2443,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Task tetap punya tenggat aslinya. Pengingat ini khusus untuk tindak lanjut.';
 
   @override
-  String get taskManagement => 'Task Management';
+  String get taskManagement => 'Dayline';
 
   @override
   String get taskMayHaveBeenMovedOr =>

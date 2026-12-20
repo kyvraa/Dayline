@@ -4425,7 +4425,7 @@ abstract class AppLocalizations {
   /// No description provided for @taskManagement.
   ///
   /// In id, this message translates to:
-  /// **'Task Management'**
+  /// **'Dayline'**
   String get taskManagement;
 
   /// No description provided for @taskMayHaveBeenMovedOr.
